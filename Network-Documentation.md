@@ -41,6 +41,9 @@ current devices to fit new ranges. The ranges we used are from 0-31,
 
 **Configuration Tables**
 
+Router Configuration Table:
+
+
 | Department  | Interface | IP Address   | Subnet Mask     |
 |-------------|-----------|--------------|-----------------|
 | Guest       | G0/0      | 192.168.0.1  | 255.255.255.224 |
@@ -48,7 +51,6 @@ current devices to fit new ranges. The ranges we used are from 0-31,
 | Sales       | G0/1.20   | 192.168.0.65 | 255.255.255.224 |
 | Back Office | G0/2      | 192.168.0.96 | 255.255.255.224 |
 
-Router Configuration Table:
 
 Device Configuration Table:
 
